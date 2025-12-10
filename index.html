@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Brightwave — Digital Marketing & Creative Studio</title>
+  <meta name="description" content="Brightwave — Creative digital agency: services, portfolio, transparent pricing." />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0b1020;
+      --card:#0f1724;
+      --muted:#9aa4b2;
+      --accent:#22c55e; /* green accent */
+      --accent-2:#06b6d4; /* cyan */
+      --glass: rgba(255,255,255,0.04);
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,#05060a 0%, #071026 60%);
+      color: #e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px;
+    }
+
+    /* Container */
+    .site{max-width:1200px;margin:0 auto}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;font-family:Montserrat;color:#021018
+    }
+    .brand h1{font-family:Montserrat;margin:0;font-size:18px}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .cta{background:var(--accent);padding:10px 14px;border-radius:10px;color:#021018;text-decoration:none;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero .eyebrow{color:var(--accent);font-weight:700;font-family:Montserrat}
+    .hero h2{font-family:Montserrat;font-size:36px;margin:8px 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px}
+    .demo{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px 14px;border-radius:10px;color:var(--muted);text-decoration:none}
+
+    .hero-visual{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border-radius:16px;padding:18px;min-height:260px;display:flex;flex-direction:column;gap:12px}
+    .stats{display:flex;gap:12px;justify-content:space-between}
+    .stat{background:var(--glass);padding:12px;border-radius:10px;flex:1;text-align:center}
+    .stat strong{display:block;font-family:Montserrat}
+
+    /* Sections */
+    section{margin-top:40px}
+    .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+    .section-head h3{font-family:Montserrat;margin:0}
+    .section-head p{color:var(--muted);margin:0}
+
+    /* Services */
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+    .service{background:var(--card);padding:18px;border-radius:var(--radius);min-height:150px}
+    .service h4{font-family:Montserrat;margin:8px 0}
+    .service p{color:var(--muted);margin:0}
+
+    /* Portfolio */
+    a.piece {color:#e6eef6; text-decoration:none;}
+    a.piece:hover strong {text-decoration:underline;}
+
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+    .piece{border-radius:12px;overflow:hidden;background:#071226;min-height:160px;display:flex;flex-direction:column}
+    .piece img{width:100%;height:160px;object-fit:cover;display:block}
+    .piece .meta{padding:10px}
+    .tag{display:inline-block;background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:12px;color:var(--muted)}
+
+    /* Pricing */
+    .pricing{display:flex;gap:16px;margin-top:18px}
+    .plan{flex:1;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:14px;border:1px solid rgba(255,255,255,0.03)}
+    .plan h4{font-family:Montserrat;margin:0 0 8px}
+    .price{font-family:Montserrat;font-size:28px;margin:8px 0}
+    .features{color:var(--muted);margin:12px 0}
+    .plan .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:#021018}
+
+    footer{margin-top:48px;padding:28px 0;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;color:var(--muted)}
+
+    /* Responsiveness */
+    @media (max-width:1000px){
+      .hero{grid-template-columns:1fr}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .portfolio-grid{grid-template-columns:repeat(2,1fr)}
+      .pricing{flex-direction:column}
+    }
+    @media (max-width:640px){
+      body{padding:18px}
+      nav{display:none}
+      .services{grid-template-columns:1fr}
+      .portfolio-grid{grid-template-columns:1fr}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header>
+      <div class="brand">
+        <div class="logo">BW</div>
+        <div>
+          <h1>Brightwave</h1>
+          <div class="muted" style="font-size:12px">Creative Studio</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a class="cta" href="#contact">Get a quote</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">We build brands people love</div>
+          <h2>Digital strategy, design & growth for ambitious teams</h2>
+          <p>We combine product thinking, creative design and measurable marketing to help startups and enterprises scale. You get clear strategy, beautiful execution, and measurable ROI.</p>
+          <div class="cta-row">
+            <a class="cta" href="#contact">Start a project</a>
+            <a class="demo" href="#portfolio">See portfolio</a>
+          </div>
+
+          <div style="display:flex;gap:12px;margin-top:18px">
+            <div style="background:var(--glass);padding:12px;border-radius:10px;min-width:120px">
+              <div class="muted" style="font-size:12px">Avg. client growth</div>
+              <strong style="font-family:Montserrat">+128% YoY</strong>
+            </div>
+            <div style="background:var(--glass);padding:12px;border-radius:10px;min-width:120px">
+              <div class="muted" style="font-size:12px">Avg. project</div>
+              <strong style="font-family:Montserrat">$12k+</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div style="font-weight:700">Recent wins</div>
+            <div class="muted" style="font-size:13px">Case study highlights</div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px">
+            <div style="background:linear-gradient(135deg,var(--accent),var(--accent-2));height:86px;border-radius:10px;padding:10px;color:#021018;font-weight:700;display:flex;align-items:flex-end">E‑commerce Rebrand</div>
+            <div style="background:linear-gradient(135deg,#ffb86b,#ff6b6b);height:86px;border-radius:10px;padding:10px;color:#021018;font-weight:700;display:flex;align-items:flex-end">SaaS Growth Play</div>
+          </div>
+
+          <div class="stats" style="margin-top:auto">
+            <div class="stat"><div class="muted">Avg. CAC decrease</div><strong>-34%</strong></div>
+            <div class="stat"><div class="muted">Conversion lift</div><strong>+22%</strong></div>
+            <div class="stat"><div class="muted">Retention up</div><strong>+15%</strong></div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="services">
+        <div class="section-head">
+          <h3>Services</h3>
+          <p class="muted">End-to-end capability: strategy, creative, performance.</p>
+        </div>
+
+        <div class="services">
+          <div class="service">
+            <div style="font-size:22px">🎯</div>
+            <h4>Digital Strategy</h4>
+            <p>Market research, GTM playbooks, product positioning and roadmap support to find product-market fit and scale responsibly.</p>
+          </div>
+
+          <div class="service">
+            <div style="font-size:22px">✏️</div>
+            <h4>Brand & Visual Design</h4>
+            <p>Naming, identity systems, UI kits and creative direction that make your product memorable and consistent across channels.</p>
+          </div>
+
+          <div class="service">
+            <div style="font-size:22px">⚡</div>
+            <h4>Performance Marketing</h4>
+            <p>Paid media strategy, conversion optimization, and analytics to drive qualified traffic and measurable ROI.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio">
+        <div class="section-head">
+          <h3>Portfolio</h3>
+          <p class="muted">Selected work across B2B SaaS, DTC and Marketplaces.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <a class="piece" href="#">
+            <img src="commerce.jpg" alt="Project 1">
+            <div class="meta"><strong>Atlas Commerce</strong><div class="tag">Rebrand · Growth</div></div>
+          </a>
+
+          <a class="piece" href="#">
+            <img src="code.jpg" alt="Project 2">
+            <div class="meta"><strong>Bloom Health</strong><div class="tag">Website · Strategy</div></div>
+          </a>
+
+          <a class="piece" href="#">
+            <img src="app.jpg" alt="Project 3">
+            <div class="meta"><strong>Orbit App</strong><div class="tag">Product · UX</div></div>
+          </a>
+
+          <a class="piece" href="#">
+            <img src="food.jpg" alt="Project 4">
+            <div class="meta"><strong>Kind Foods</strong><div class="tag">Campaign</div></div>
+          </a>
+
+          <a class="piece" href="#">
+            <img src="scale.jpg" alt="Project 5">
+            <div class="meta"><strong>Scale Labs</strong><div class="tag">Growth</div></div>
+          </a>
+
+          <a class="piece" href="#">
+            <img src="branding.jpg" alt="Project 6">
+            <div class="meta"><strong>HomeMade</strong><div class="tag">Branding</div></div>
+          </a>
+        </div>
+
+      </section>
+
+      <section id="pricing">
+        <div class="section-head">
+          <h3>Pricing</h3>
+          <p class="muted">Simple, predictable engagement models — pick a plan or request a custom quote.</p>
+        </div>
+
+        <div class="pricing">
+          <div class="plan">
+            <h4>Starter</h4>
+            <div class="price">$3,500</div>
+            <div class="features">Landing page + basic branding · 2 week sprint · Email support</div>
+            <a class="btn btn-primary" href="#contact">Book Starter</a>
+          </div>
+
+          <div class="plan">
+            <h4>Growth</h4>
+            <div class="price">$8,500</div>
+            <div class="features">Rebrand, Website, 3 months performance · Weekly reporting</div>
+            <a class="btn btn-primary" href="#contact">Book Growth</a>
+          </div>
+
+          <div class="plan">
+            <h4>Enterprise</h4>
+            <div class="price">Custom</div>
+            <div class="features">Dedicated team, SLA, long-term roadmap & analytics</div>
+            <a class="btn btn-primary" href="#contact">Request Quote</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:36px">
+        <div class="section-head">
+          <h3>Contact</h3>
+          <p class="muted">Let's talk about your project. Tell us the scope and timeline.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:12px">
+          <form style="background:var(--card);padding:18px;border-radius:12px;">
+            <label class="muted" style="font-size:13px">Your name</label>
+            <input placeholder="Jane Doe" style="width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;background:#061226;color:inherit">
+
+            <label class="muted" style="font-size:13px;margin-top:12px">Email</label>
+            <input placeholder="hello@company.com" style="width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;background:#061226;color:inherit">
+
+            <label class="muted" style="font-size:13px;margin-top:12px">Message</label>
+            <textarea placeholder="Tell us about your project" style="width:100%;padding:10px;border-radius:10px;border:0;margin-top:8px;background:#061226;color:inherit;min-height:120px"></textarea>
+
+            <div style="margin-top:12px">
+              <button type="button" class="cta">Send message</button>
+            </div>
+          </form>
+
+          <aside style="background:var(--glass);padding:18px;border-radius:12px;">
+            <div class="muted">Email</div>
+            <strong style="display:block;margin-bottom:6px">hello@brightwave.studio</strong>
+            <div class="muted" style="margin-top:8px">Office</div>
+            <div style="font-size:13px">Remote — India / GMT+5:30</div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© <strong>Brightwave</strong> — Creative Studio</div>
+      <div class="muted">Designed with care • Follow us @brightwave</div>
+    </footer>
+  </div>
+</body>
+</html>
